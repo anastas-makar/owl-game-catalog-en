@@ -2,7 +2,7 @@
 
 This document is primarily intended for the repository owner and backend developers. Instructions for game content authors are in [`catalog/README.md`](catalog/README.md) and the `README.md` files for the corresponding categories.
 
-The current catalog schema version is defined by the `CATALOG_SCHEMA_VERSION` constant in [`owl-catalog-tools`](https://github.com/anastas-makar/owl-catalog-tools). The catalog repository uses the pinned package version `v0.2.0`.
+The catalog schema version is defined by the `CATALOG_SCHEMA_VERSION` constant in [`owl-catalog-tools`](https://github.com/anastas-makar/owl-catalog-tools). The validator package has its own independent release version. Catalog CI and local instructions pin it to the `v0.3.0` tag; publish this validator tag before publishing a catalog release.
 
 After the first production release, changes to the catalog structure, validation rules, and contributor requirements are recorded in [`catalog/CHANGELOG.md`](catalog/CHANGELOG.md).
 
@@ -97,7 +97,7 @@ Local validation requires Python 3.11 or later and Git. Install
 the `owl-catalog-tools` version pinned for this repository:
 
 ```bash
-python -m pip install "git+https://github.com/anastas-makar/owl-catalog-tools.git@v0.2.0"
+python -m pip install "git+https://github.com/anastas-makar/owl-catalog-tools.git@v0.3.0"
 ```
 
 Reinstallation is needed only when the pinned tool version changes.

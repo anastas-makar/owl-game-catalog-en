@@ -17,7 +17,7 @@ The catalog is stored as separate JSON files. The [`owl-catalog-tools`](https://
 5. Install the validation tool (required only for initial setup or when updating its version):
 
    ```bash
-   python -m pip install "git+https://github.com/anastas-makar/owl-catalog-tools.git@v0.2.0"
+   python -m pip install "git+https://github.com/anastas-makar/owl-catalog-tools.git@v0.3.0"
    ```
 
    Validation requires Python 3.11 or later and Git.
@@ -60,6 +60,7 @@ Start with the [general instructions for catalog authors](catalog/README.md), th
 * [locations](catalog/locations/README.md);
 * [maps](catalog/maps/README.md);
 * [medals](catalog/medals/README.md);
+* [merchants](catalog/merchants/README.md);
 * [plants](catalog/plants/README.md);
 * [quests](catalog/quests/README.md);
 * [recipes](catalog/recipes/README.md);

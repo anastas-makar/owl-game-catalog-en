@@ -25,6 +25,7 @@ catalog/
   locations/
   maps/
   medals/
+  merchants/
   plants/
   pouches/
   quests/
@@ -218,7 +219,7 @@ Validation requires Python 3.11 or later, Git, and the package
 Install the package version pinned for this catalog:
 
 ```bash
-python -m pip install "git+https://github.com/anastas-makar/owl-catalog-tools.git@v0.2.0"
+python -m pip install "git+https://github.com/anastas-makar/owl-catalog-tools.git@v0.3.0"
 ```
 
 There is no need to reinstall the package before each validation.
@@ -257,6 +258,7 @@ with the `width / height` ratio in the catalog.
 * [Locations](locations/README.md)
 * [Maps](maps/README.md)
 * [Medals](medals/README.md)
+* [Merchants](merchants/README.md)
 * [Plants](plants/README.md)
 * [Quests](quests/README.md)
 * [Recipes](recipes/README.md)
