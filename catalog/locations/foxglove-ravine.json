@@ -30,5 +30,10 @@
       "questTemplateId": "herbalists-keepsake",
       "questButtonText": "Examine the find"
     }
+  ],
+  "tags": [
+    "forest",
+    "glade",
+    "plain"
   ]
 }

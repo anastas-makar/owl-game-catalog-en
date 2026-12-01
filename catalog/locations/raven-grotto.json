@@ -16,5 +16,8 @@
       "questTemplateId": "ravens-cache",
       "questButtonText": "Examine the cache"
     }
+  ],
+  "tags": [
+    "forest"
   ]
 }

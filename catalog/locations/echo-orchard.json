@@ -30,5 +30,8 @@
       "imageKey": "locations/echo-orchard/glass-apples.webp",
       "sceneNumber": 30
     }
+  ],
+  "tags": [
+    "plain"
   ]
 }
