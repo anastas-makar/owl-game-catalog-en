@@ -1,0 +1,15 @@
+{
+  "templateId": "wandering-architect",
+  "name": "Wandering Architect",
+  "description": "Magnificent buildings and remarkable locations.",
+  "previewDescription": "A wandering architect has arrived.",
+  "imageKey": "merchants/wandering-architect.webp",
+  "availableProductTypes": [
+    "BUILDINGS",
+    "LOCATIONS"
+  ],
+  "pricePolicy": {
+    "firstPrice": 100,
+    "increasePerPurchase": 100
+  }
+}

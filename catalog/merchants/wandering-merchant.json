@@ -1,0 +1,11 @@
+{
+  "templateId": "wandering-merchant",
+  "name": "Wandering Merchant",
+  "description": "The merchant offers a rich selection of goods for every occasion.",
+  "previewDescription": "A wandering merchant has arrived.",
+  "imageKey": "merchants/wandering-merchant.webp",
+  "pricePolicy": {
+    "firstPrice": 100,
+    "increasePerPurchase": 50
+  }
+}

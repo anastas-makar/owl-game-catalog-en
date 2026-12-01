@@ -1,0 +1,16 @@
+{
+  "templateId": "wandering-herbalist",
+  "name": "Wandering Herbalist",
+  "description": "The herbalist offers unusual plants, curiosities, and recipes.",
+  "previewDescription": "A wandering herbalist has arrived.",
+  "imageKey": "merchants/wandering-herbalist.webp",
+  "availableProductTypes": [
+    "PLANTS",
+    "RECIPES",
+    "GARDEN_ITEMS"
+  ],
+  "pricePolicy": {
+    "firstPrice": 25,
+    "increasePerPurchase": 50
+  }
+}

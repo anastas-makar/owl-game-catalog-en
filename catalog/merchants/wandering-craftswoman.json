@@ -1,0 +1,14 @@
+{
+  "templateId": "wandering-craftswoman",
+  "name": "Wandering Craftswoman",
+  "description": "Furniture and accessories for a cozy home.",
+  "previewDescription": "A wandering craftswoman has arrived.",
+  "imageKey": "merchants/wandering-craftswoman.webp",
+  "availableProductTypes": [
+    "FURNITURE"
+  ],
+  "pricePolicy": {
+    "firstPrice": 75,
+    "increasePerPurchase": 25
+  }
+}
