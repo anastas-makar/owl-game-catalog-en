@@ -1,0 +1,14 @@
+{
+  "templateId": "adventurer",
+  "name": "Adventurer",
+  "description": "Maps of the most remarkable places.",
+  "previewDescription": "An adventurer has arrived.",
+  "imageKey": "merchants/adventurer.webp",
+  "availableProductTypes": [
+    "MAPS"
+  ],
+  "pricePolicy": {
+    "firstPrice": 200,
+    "increasePerPurchase": 100
+  }
+}
