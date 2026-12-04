@@ -17,7 +17,7 @@ The catalog is stored as separate JSON files. The [`owl-catalog-tools`](https://
 5. Install the validation tool (required only for initial setup or when updating its version):
 
    ```bash
-   python -m pip install "git+https://github.com/anastas-makar/owl-catalog-tools.git@v0.3.0"
+   python -m pip install "git+https://github.com/anastas-makar/owl-catalog-tools.git@v0.3.1"
    ```
 
    Validation requires Python 3.11 or later and Git.

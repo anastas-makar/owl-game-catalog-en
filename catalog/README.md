@@ -219,7 +219,7 @@ Validation requires Python 3.11 or later, Git, and the package
 Install the package version pinned for this catalog:
 
 ```bash
-python -m pip install "git+https://github.com/anastas-makar/owl-catalog-tools.git@v0.3.0"
+python -m pip install "git+https://github.com/anastas-makar/owl-catalog-tools.git@v0.3.1"
 ```
 
 There is no need to reinstall the package before each validation.
