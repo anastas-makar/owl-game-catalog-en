@@ -9,7 +9,7 @@ A pouch template is not a game world object. Since all pouches participate in an
 ```json
 {
   "templateId": "pouch1",
-  "imageKey": "pouches/pouch1.png",
+  "imageKey": "pouches/pouch1.webp",
   "tags": [
   "default"
   ]
@@ -18,7 +18,7 @@ A pouch template is not a game world object. Since all pouches participate in an
 
 The filename must match `templateId`: the `pouch1` template is stored in `pouch1.json`.
 
-`imageKey` is an S3 object key without a leading `/`. The standard set uses keys `pouches/pouch1.png` … `pouches/pouch32.png`.
+`imageKey` is an S3 object key without a leading `/`. The standard set uses keys `pouches/pouch1.webp` … `pouches/pouch32.webp`.
 
 ## Tags
 
