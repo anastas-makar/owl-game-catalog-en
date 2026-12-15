@@ -1,0 +1,8 @@
+{
+  "templateId": "pumpkin",
+  "name": "Pumpkin",
+  "description": "A ripe orange pumpkin.",
+  "imageKey": "supplies/pumpkin.webp",
+  "effectType": "HEAL",
+  "effectAmount": 35
+}

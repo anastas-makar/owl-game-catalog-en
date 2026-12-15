@@ -1,0 +1,8 @@
+{
+  "templateId": "scorching-tincture",
+  "name": "Scorching Tincture",
+  "description": "An amber tincture that burns an enemy with magical heat.",
+  "imageKey": "supplies/scorching-tincture.webp",
+  "effectType": "DAMAGE",
+  "effectAmount": 170
+}

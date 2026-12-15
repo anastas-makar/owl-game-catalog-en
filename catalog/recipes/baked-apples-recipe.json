@@ -1,0 +1,11 @@
+{
+  "templateId": "baked-apples-recipe",
+  "description": "Recipe: baked apples.",
+  "resultSupplyTemplateId": "baked-apples",
+  "ingredients": [
+    {
+      "supplyTemplateId": "apple",
+      "amount": 2
+    }
+  ]
+}

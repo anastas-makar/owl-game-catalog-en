@@ -1,0 +1,8 @@
+{
+  "templateId": "pear",
+  "name": "Pears",
+  "description": "A harvest from the garden or pond: pears.",
+  "imageKey": "supplies/pear.webp",
+  "effectType": "HEAL",
+  "effectAmount": 20
+}

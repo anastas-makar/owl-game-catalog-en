@@ -1,0 +1,8 @@
+{
+  "templateId": "beet-soup",
+  "name": "Beet Soup",
+  "description": "A warming soup of beet and milk.",
+  "imageKey": "supplies/beet-soup.webp",
+  "effectType": "HEAL",
+  "effectAmount": 80
+}

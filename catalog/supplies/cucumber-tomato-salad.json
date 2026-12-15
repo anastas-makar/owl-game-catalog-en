@@ -1,0 +1,8 @@
+{
+  "templateId": "cucumber-tomato-salad",
+  "name": "Cucumber and Tomato Salad",
+  "description": "A fresh salad of cucumbers and tomatoes.",
+  "imageKey": "supplies/cucumber-tomato-salad.webp",
+  "effectType": "HEAL",
+  "effectAmount": 65
+}

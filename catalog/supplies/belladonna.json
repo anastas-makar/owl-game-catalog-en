@@ -1,0 +1,8 @@
+{
+  "templateId": "belladonna",
+  "name": "Belladonna",
+  "description": "Poisonous belladonna berries.",
+  "imageKey": "supplies/belladonna.webp",
+  "effectType": "NO_EFFECT",
+  "effectAmount": 0
+}

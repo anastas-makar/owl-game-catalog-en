@@ -1,0 +1,9 @@
+{
+  "templateId": "buttercup-plant",
+  "name": "Buttercup",
+  "description": "An herb with bright yellow flowers.",
+  "imageKey": "plants/buttercup-plant.webp",
+  "supplyTemplateId": "buttercup",
+  "supplyAmount": 2,
+  "seedAmount": 2
+}

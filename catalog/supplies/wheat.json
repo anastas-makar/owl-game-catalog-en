@@ -1,0 +1,8 @@
+{
+  "templateId": "wheat",
+  "name": "Wheat",
+  "description": "Wheat grains for baking.",
+  "imageKey": "supplies/wheat.webp",
+  "effectType": "HEAL",
+  "effectAmount": 15
+}

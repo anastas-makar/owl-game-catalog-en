@@ -1,0 +1,9 @@
+{
+  "templateId": "cucumber-plant",
+  "name": "Cucumber",
+  "description": "Vines bearing crisp green cucumbers.",
+  "imageKey": "plants/cucumber-plant.webp",
+  "supplyTemplateId": "cucumber",
+  "supplyAmount": 3,
+  "seedAmount": 2
+}

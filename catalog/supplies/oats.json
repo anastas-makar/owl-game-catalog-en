@@ -1,0 +1,8 @@
+{
+  "templateId": "oats",
+  "name": "Oats",
+  "description": "Oat grains for a hearty porridge.",
+  "imageKey": "supplies/oats.webp",
+  "effectType": "HEAL",
+  "effectAmount": 15
+}

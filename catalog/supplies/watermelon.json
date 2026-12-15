@@ -1,0 +1,8 @@
+{
+  "templateId": "watermelon",
+  "name": "Watermelon",
+  "description": "Sweet red watermelon flesh.",
+  "imageKey": "supplies/watermelon.webp",
+  "effectType": "HEAL",
+  "effectAmount": 30
+}

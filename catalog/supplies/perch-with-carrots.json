@@ -1,0 +1,8 @@
+{
+  "templateId": "perch-with-carrots",
+  "name": "Perch with Carrots",
+  "description": "Baked perch with carrots.",
+  "imageKey": "supplies/perch-with-carrots.webp",
+  "effectType": "HEAL",
+  "effectAmount": 100
+}

@@ -1,0 +1,8 @@
+{
+  "templateId": "rice",
+  "name": "Rice",
+  "description": "Rice grains for cooking.",
+  "imageKey": "supplies/rice.webp",
+  "effectType": "HEAL",
+  "effectAmount": 15
+}

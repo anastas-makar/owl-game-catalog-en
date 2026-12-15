@@ -1,0 +1,8 @@
+{
+  "templateId": "tropical-fish",
+  "name": "Tropical Fish",
+  "description": "A harvest from the garden or pond: tropical fish.",
+  "imageKey": "supplies/tropical-fish.webp",
+  "effectType": "HEAL",
+  "effectAmount": 20
+}

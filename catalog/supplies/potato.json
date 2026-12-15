@@ -1,0 +1,8 @@
+{
+  "templateId": "potato",
+  "name": "Potato",
+  "description": "Fresh potato tubers.",
+  "imageKey": "supplies/potato.webp",
+  "effectType": "HEAL",
+  "effectAmount": 25
+}

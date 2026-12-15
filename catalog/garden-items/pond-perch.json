@@ -1,0 +1,10 @@
+{
+  "templateId": "pond-perch",
+  "name": "Pond Perch",
+  "description": "Striped perch living in the pond.",
+  "imageKey": "garden-items/pond-perch.webp",
+  "supplyTemplateId": "perch",
+  "supplyAmount": 1,
+  "itemType": "FISH",
+  "gardenType": "POOL"
+}

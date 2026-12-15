@@ -1,0 +1,9 @@
+{
+  "templateId": "herb-paris-plant",
+  "name": "Herb Paris",
+  "description": "A woodland herb with a dark berry and four leaves.",
+  "imageKey": "plants/herb-paris-plant.webp",
+  "supplyTemplateId": "herb-paris",
+  "supplyAmount": 2,
+  "seedAmount": 2
+}

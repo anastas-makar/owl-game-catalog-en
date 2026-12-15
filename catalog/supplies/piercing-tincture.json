@@ -1,0 +1,8 @@
+{
+  "templateId": "piercing-tincture",
+  "name": "Piercing Tincture",
+  "description": "A dark alchemical tincture that damages an enemy.",
+  "imageKey": "supplies/piercing-tincture.webp",
+  "effectType": "DAMAGE",
+  "effectAmount": 120
+}

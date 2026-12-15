@@ -1,0 +1,8 @@
+{
+  "templateId": "pumpkin-fish-soup",
+  "name": "Pumpkin Fish Soup",
+  "description": "A hearty soup of flounder and pumpkin.",
+  "imageKey": "supplies/pumpkin-fish-soup.webp",
+  "effectType": "HEAL",
+  "effectAmount": 130
+}

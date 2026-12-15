@@ -1,0 +1,9 @@
+{
+  "templateId": "pumpkin-plant",
+  "name": "Pumpkin",
+  "description": "A sprawling plant bearing large orange pumpkins.",
+  "imageKey": "plants/pumpkin-plant.webp",
+  "supplyTemplateId": "pumpkin",
+  "supplyAmount": 3,
+  "seedAmount": 2
+}

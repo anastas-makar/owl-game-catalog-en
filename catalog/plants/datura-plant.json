@@ -1,0 +1,9 @@
+{
+  "templateId": "datura-plant",
+  "name": "Datura",
+  "description": "A flowering plant with poisonous parts.",
+  "imageKey": "plants/datura-plant.webp",
+  "supplyTemplateId": "datura",
+  "supplyAmount": 2,
+  "seedAmount": 2
+}

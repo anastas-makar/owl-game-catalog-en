@@ -1,0 +1,8 @@
+{
+  "templateId": "cranberry",
+  "name": "Cranberries",
+  "description": "Tart, sweet red berries.",
+  "imageKey": "supplies/cranberry.webp",
+  "effectType": "HEAL",
+  "effectAmount": 20
+}

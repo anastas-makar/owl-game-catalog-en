@@ -1,0 +1,9 @@
+{
+  "templateId": "wheat-plant",
+  "name": "Wheat",
+  "description": "A cereal crop with golden ears.",
+  "imageKey": "plants/wheat-plant.webp",
+  "supplyTemplateId": "wheat",
+  "supplyAmount": 3,
+  "seedAmount": 2
+}

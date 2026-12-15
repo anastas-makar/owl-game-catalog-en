@@ -1,0 +1,10 @@
+{
+  "templateId": "lotus-plant",
+  "name": "Lotus",
+  "description": "A pink aquatic flower.",
+  "imageKey": "garden-items/lotus-plant.webp",
+  "supplyTemplateId": "lotus",
+  "supplyAmount": 1,
+  "itemType": "WATER_PLANT",
+  "gardenType": "POOL"
+}

@@ -1,0 +1,9 @@
+{
+  "templateId": "hogweed-plant",
+  "name": "Hogweed",
+  "description": "A tall plant with white umbrella-shaped flower clusters.",
+  "imageKey": "plants/hogweed-plant.webp",
+  "supplyTemplateId": "hogweed",
+  "supplyAmount": 2,
+  "seedAmount": 2
+}

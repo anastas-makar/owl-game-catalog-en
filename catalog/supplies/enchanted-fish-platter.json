@@ -1,0 +1,8 @@
+{
+  "templateId": "enchanted-fish-platter",
+  "name": "Enchanted Fish Platter",
+  "description": "A fantastical fish dish garnished with a lotus blossom.",
+  "imageKey": "supplies/enchanted-fish-platter.webp",
+  "effectType": "HEAL",
+  "effectAmount": 140
+}
