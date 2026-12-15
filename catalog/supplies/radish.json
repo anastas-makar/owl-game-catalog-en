@@ -1,0 +1,8 @@
+{
+  "templateId": "radish",
+  "name": "Radish",
+  "description": "Crisp red radishes.",
+  "imageKey": "supplies/radish.webp",
+  "effectType": "HEAL",
+  "effectAmount": 20
+}

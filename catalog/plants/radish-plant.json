@@ -1,0 +1,9 @@
+{
+  "templateId": "radish-plant",
+  "name": "Radish",
+  "description": "A low-growing plant with red roots.",
+  "imageKey": "plants/radish-plant.webp",
+  "supplyTemplateId": "radish",
+  "supplyAmount": 3,
+  "seedAmount": 2
+}

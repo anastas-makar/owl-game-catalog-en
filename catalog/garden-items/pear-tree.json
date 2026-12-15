@@ -1,0 +1,10 @@
+{
+  "templateId": "pear-tree",
+  "name": "Pear Tree",
+  "description": "A pear tree with sweet fruit.",
+  "imageKey": "garden-items/pear-tree.webp",
+  "supplyTemplateId": "pear",
+  "supplyAmount": 3,
+  "itemType": "TREE",
+  "gardenType": "GARDEN"
+}

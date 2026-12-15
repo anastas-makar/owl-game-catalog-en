@@ -1,0 +1,9 @@
+{
+  "templateId": "potato-plant",
+  "name": "Potato",
+  "description": "A potato plant with underground tubers.",
+  "imageKey": "plants/potato-plant.webp",
+  "supplyTemplateId": "potato",
+  "supplyAmount": 3,
+  "seedAmount": 2
+}

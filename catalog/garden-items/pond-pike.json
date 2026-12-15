@@ -1,0 +1,10 @@
+{
+  "templateId": "pond-pike",
+  "name": "Pond Pike",
+  "description": "Predatory pike living in the pond.",
+  "imageKey": "garden-items/pond-pike.webp",
+  "supplyTemplateId": "pike",
+  "supplyAmount": 1,
+  "itemType": "FISH",
+  "gardenType": "POOL"
+}

@@ -1,0 +1,9 @@
+{
+  "templateId": "tomato-plant",
+  "name": "Tomato",
+  "description": "A plant bearing juicy red tomatoes.",
+  "imageKey": "plants/tomato-plant.webp",
+  "supplyTemplateId": "tomato",
+  "supplyAmount": 3,
+  "seedAmount": 2
+}

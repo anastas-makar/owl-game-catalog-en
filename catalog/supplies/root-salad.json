@@ -1,0 +1,8 @@
+{
+  "templateId": "root-salad",
+  "name": "Root Vegetable Salad",
+  "description": "A crisp salad of radish and carrot.",
+  "imageKey": "supplies/root-salad.webp",
+  "effectType": "HEAL",
+  "effectAmount": 75
+}

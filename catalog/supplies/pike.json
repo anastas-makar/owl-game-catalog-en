@@ -1,0 +1,8 @@
+{
+  "templateId": "pike",
+  "name": "Pike",
+  "description": "A harvest from the garden or pond: pike.",
+  "imageKey": "supplies/pike.webp",
+  "effectType": "HEAL",
+  "effectAmount": 20
+}

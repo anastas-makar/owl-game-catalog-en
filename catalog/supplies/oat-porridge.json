@@ -1,0 +1,8 @@
+{
+  "templateId": "oat-porridge",
+  "name": "Oat Porridge",
+  "description": "Oat porridge made with milk.",
+  "imageKey": "supplies/oat-porridge.webp",
+  "effectType": "HEAL",
+  "effectAmount": 60
+}

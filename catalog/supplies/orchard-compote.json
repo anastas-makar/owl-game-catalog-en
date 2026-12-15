@@ -1,0 +1,8 @@
+{
+  "templateId": "orchard-compote",
+  "name": "Apple and Pear Compote",
+  "description": "A fragrant apple and pear compote.",
+  "imageKey": "supplies/orchard-compote.webp",
+  "effectType": "HEAL",
+  "effectAmount": 75
+}

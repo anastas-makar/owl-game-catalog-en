@@ -1,0 +1,9 @@
+{
+  "templateId": "oat-plant",
+  "name": "Oats",
+  "description": "A cereal crop with clusters of oat grains.",
+  "imageKey": "plants/oat-plant.webp",
+  "supplyTemplateId": "oats",
+  "supplyAmount": 3,
+  "seedAmount": 2
+}

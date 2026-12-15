@@ -1,0 +1,15 @@
+{
+  "templateId": "pike-with-tomatoes-recipe",
+  "description": "Recipe: pike with tomatoes.",
+  "resultSupplyTemplateId": "pike-with-tomatoes",
+  "ingredients": [
+    {
+      "supplyTemplateId": "pike",
+      "amount": 1
+    },
+    {
+      "supplyTemplateId": "tomato",
+      "amount": 2
+    }
+  ]
+}

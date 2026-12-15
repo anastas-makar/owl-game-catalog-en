@@ -1,0 +1,8 @@
+{
+  "templateId": "wheat-bread",
+  "name": "Wheat Bread",
+  "description": "Fresh wheat bread made with milk.",
+  "imageKey": "supplies/wheat-bread.webp",
+  "effectType": "HEAL",
+  "effectAmount": 65
+}

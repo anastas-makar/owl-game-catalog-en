@@ -1,0 +1,15 @@
+{
+  "templateId": "piercing-tincture-recipe",
+  "description": "Recipe: piercing tincture.",
+  "resultSupplyTemplateId": "piercing-tincture",
+  "ingredients": [
+    {
+      "supplyTemplateId": "datura",
+      "amount": 1
+    },
+    {
+      "supplyTemplateId": "belladonna",
+      "amount": 1
+    }
+  ]
+}

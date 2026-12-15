@@ -1,0 +1,8 @@
+{
+  "templateId": "powerful-bomb",
+  "name": "Powerful Bomb",
+  "description": "A powerful magical bomb that damages an enemy.",
+  "imageKey": "supplies/powerful-bomb.webp",
+  "effectType": "DAMAGE",
+  "effectAmount": 250
+}

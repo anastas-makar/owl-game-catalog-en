@@ -1,0 +1,8 @@
+{
+  "templateId": "herb-paris",
+  "name": "Herb Paris",
+  "description": "A poisonous woodland berry.",
+  "imageKey": "supplies/herb-paris.webp",
+  "effectType": "NO_EFFECT",
+  "effectAmount": 0
+}

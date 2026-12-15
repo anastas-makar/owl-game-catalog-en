@@ -1,0 +1,8 @@
+{
+  "templateId": "tomato",
+  "name": "Tomato",
+  "description": "Juicy ripe tomatoes.",
+  "imageKey": "supplies/tomato.webp",
+  "effectType": "HEAL",
+  "effectAmount": 25
+}

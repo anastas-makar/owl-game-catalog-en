@@ -1,0 +1,15 @@
+{
+  "templateId": "root-salad-recipe",
+  "description": "Recipe: root vegetable salad.",
+  "resultSupplyTemplateId": "root-salad",
+  "ingredients": [
+    {
+      "supplyTemplateId": "radish",
+      "amount": 2
+    },
+    {
+      "supplyTemplateId": "carrot",
+      "amount": 1
+    }
+  ]
+}

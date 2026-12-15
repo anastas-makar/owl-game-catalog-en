@@ -1,0 +1,9 @@
+{
+  "templateId": "belladonna-plant",
+  "name": "Belladonna",
+  "description": "A plant with purple flowers and poisonous berries.",
+  "imageKey": "plants/belladonna-plant.webp",
+  "supplyTemplateId": "belladonna",
+  "supplyAmount": 2,
+  "seedAmount": 2
+}

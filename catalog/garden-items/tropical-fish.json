@@ -1,0 +1,10 @@
+{
+  "templateId": "tropical-fish",
+  "name": "Tropical Fish",
+  "description": "Colorful fish living in the pond.",
+  "imageKey": "garden-items/tropical-fish.webp",
+  "supplyTemplateId": "tropical-fish",
+  "supplyAmount": 1,
+  "itemType": "FISH",
+  "gardenType": "POOL"
+}

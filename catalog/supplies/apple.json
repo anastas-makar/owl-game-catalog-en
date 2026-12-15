@@ -1,0 +1,8 @@
+{
+  "templateId": "apple",
+  "name": "Apples",
+  "description": "A harvest from the garden or pond: apples.",
+  "imageKey": "supplies/apple.webp",
+  "effectType": "HEAL",
+  "effectAmount": 20
+}

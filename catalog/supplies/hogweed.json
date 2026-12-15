@@ -1,0 +1,8 @@
+{
+  "templateId": "hogweed",
+  "name": "Hogweed",
+  "description": "A hazardous herb prized by alchemists.",
+  "imageKey": "supplies/hogweed.webp",
+  "effectType": "NO_EFFECT",
+  "effectAmount": 0
+}

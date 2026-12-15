@@ -1,0 +1,10 @@
+{
+  "templateId": "apple-tree",
+  "name": "Apple Tree",
+  "description": "An apple tree bearing ripe apples.",
+  "imageKey": "garden-items/apple-tree.webp",
+  "supplyTemplateId": "apple",
+  "supplyAmount": 3,
+  "itemType": "TREE",
+  "gardenType": "GARDEN"
+}

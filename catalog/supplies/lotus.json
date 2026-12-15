@@ -1,0 +1,8 @@
+{
+  "templateId": "lotus",
+  "name": "Lotus Blossom",
+  "description": "A harvest from the garden or pond: lotus blossom.",
+  "imageKey": "supplies/lotus.webp",
+  "effectType": "NO_EFFECT",
+  "effectAmount": 0
+}

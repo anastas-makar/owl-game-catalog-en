@@ -1,0 +1,8 @@
+{
+  "templateId": "baked-apples",
+  "name": "Baked Apples",
+  "description": "Soft, fragrant baked apples.",
+  "imageKey": "supplies/baked-apples.webp",
+  "effectType": "HEAL",
+  "effectAmount": 55
+}

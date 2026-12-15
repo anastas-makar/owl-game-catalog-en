@@ -1,0 +1,8 @@
+{
+  "templateId": "buttercup",
+  "name": "Buttercup",
+  "description": "A poisonous flower used in alchemical recipes.",
+  "imageKey": "supplies/buttercup.webp",
+  "effectType": "NO_EFFECT",
+  "effectAmount": 0
+}
