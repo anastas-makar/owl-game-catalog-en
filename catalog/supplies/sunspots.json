@@ -1,0 +1,8 @@
+{
+  "templateId": "sunspots",
+  "name": "Sunspots",
+  "description": "A golden potion that scorches an enemy with magical heat.",
+  "imageKey": "supplies/sunspots.webp",
+  "effectType": "DAMAGE",
+  "effectAmount": 250
+}

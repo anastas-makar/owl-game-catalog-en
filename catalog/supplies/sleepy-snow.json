@@ -1,0 +1,8 @@
+{
+  "templateId": "sleepy-snow",
+  "name": "Sleepy Snow",
+  "description": "A snowy lavender potion that deals powerful icy magical damage.",
+  "imageKey": "supplies/sleepy-snow.webp",
+  "effectType": "DAMAGE",
+  "effectAmount": 320
+}
