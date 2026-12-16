@@ -1,0 +1,8 @@
+{
+  "templateId": "burning-borscht",
+  "name": "Burning Borscht",
+  "description": "A bright red potion that flares with magical fire on impact.",
+  "imageKey": "supplies/burning-borscht.webp",
+  "effectType": "DAMAGE",
+  "effectAmount": 370
+}

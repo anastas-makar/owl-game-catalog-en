@@ -1,0 +1,8 @@
+{
+  "templateId": "roar-of-sirens",
+  "name": "Roar of Sirens",
+  "description": "A sea-colored potion whose magical roar strikes an enemy.",
+  "imageKey": "supplies/roar-of-sirens.webp",
+  "effectType": "DAMAGE",
+  "effectAmount": 390
+}

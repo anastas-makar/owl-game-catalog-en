@@ -1,0 +1,8 @@
+{
+  "templateId": "cold-beauty",
+  "name": "Cold Beauty",
+  "description": "An icy potion that deals magical damage to an enemy.",
+  "imageKey": "supplies/cold-beauty.webp",
+  "effectType": "DAMAGE",
+  "effectAmount": 220
+}

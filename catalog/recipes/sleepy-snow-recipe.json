@@ -1,0 +1,15 @@
+{
+  "templateId": "sleepy-snow-recipe",
+  "description": "Recipe: sleepy snow.",
+  "resultSupplyTemplateId": "sleepy-snow",
+  "ingredients": [
+    {
+      "supplyTemplateId": "piercing-tincture",
+      "amount": 1
+    },
+    {
+      "supplyTemplateId": "datura",
+      "amount": 1
+    }
+  ]
+}

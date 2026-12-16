@@ -1,0 +1,8 @@
+{
+  "templateId": "empress-perfume",
+  "name": "Empress's Perfume",
+  "description": "A rose-colored potion with a scorching magical effect.",
+  "imageKey": "supplies/empress-perfume.webp",
+  "effectType": "DAMAGE",
+  "effectAmount": 270
+}
