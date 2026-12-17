@@ -1,0 +1,6 @@
+{
+  "templateId": "bear",
+  "kind": "bear",
+  "initialDisplayName": "Brown Bear",
+  "imageKey": "animals/bear.webp"
+}

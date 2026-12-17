@@ -1,0 +1,6 @@
+{
+  "templateId": "rabbit",
+  "kind": "rabbit",
+  "initialDisplayName": "Floppy-Eared Rabbit",
+  "imageKey": "animals/rabbit.webp"
+}

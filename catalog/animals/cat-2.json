@@ -1,0 +1,6 @@
+{
+  "templateId": "cat-2",
+  "kind": "cat",
+  "initialDisplayName": "Grey Cat",
+  "imageKey": "animals/cat-2.webp"
+}
