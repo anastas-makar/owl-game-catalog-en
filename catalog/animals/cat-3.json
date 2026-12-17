@@ -1,0 +1,6 @@
+{
+  "templateId": "cat-3",
+  "kind": "cat",
+  "initialDisplayName": "Fluffy Cat",
+  "imageKey": "animals/cat-3.webp"
+}

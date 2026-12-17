@@ -1,0 +1,6 @@
+{
+  "templateId": "pug",
+  "kind": "pug",
+  "initialDisplayName": "Whiskered Pug",
+  "imageKey": "animals/pug.webp"
+}
