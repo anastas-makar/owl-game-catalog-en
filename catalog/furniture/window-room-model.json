@@ -1,7 +1,7 @@
 {
   "templateId": "window-room-model",
   "name": "Room Behind Glass",
-  "imageKey": "furniture/window-room-model.png",
+  "imageKey": "furniture/window-room-model.webp",
   "price": 10,
   "height": 0.150,
   "width": 0.150,
