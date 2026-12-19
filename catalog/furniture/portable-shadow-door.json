@@ -1,7 +1,7 @@
 {
   "templateId": "portable-shadow-door",
   "name": "Shadow of an Unfamiliar Door",
-  "imageKey": "furniture/portable-shadow-door.png",
+  "imageKey": "furniture/portable-shadow-door.webp",
   "price": 5,
   "height": 0.250,
   "width": 0.250,
