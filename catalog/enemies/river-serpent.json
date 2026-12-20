@@ -1,0 +1,12 @@
+{
+  "templateId": "river-serpent",
+  "name": "Blue-green River Serpent",
+  "description": "A scaled serpent rises from the river current.",
+  "imageKey": "enemies/river-serpent.webp",
+  "health": 500,
+  "damage": 450,
+  "tags": [
+    "river",
+    "snake"
+  ]
+}

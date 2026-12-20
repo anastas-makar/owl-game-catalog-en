@@ -1,0 +1,12 @@
+{
+  "templateId": "plain-dust-wisp",
+  "name": "Plains Dust Elemental",
+  "description": "The wind gathers dust into a restless spirit of the plains.",
+  "imageKey": "enemies/plain-dust-wisp.webp",
+  "health": 300,
+  "damage": 350,
+  "tags": [
+    "plain",
+    "weak"
+  ]
+}

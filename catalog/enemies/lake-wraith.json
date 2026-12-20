@@ -1,0 +1,12 @@
+{
+  "templateId": "lake-wraith",
+  "name": "Lake Water Wraith",
+  "description": "A cold water wraith shimmers above a still lake.",
+  "imageKey": "enemies/lake-wraith.webp",
+  "health": 400,
+  "damage": 400,
+  "tags": [
+    "lake",
+    "undead"
+  ]
+}

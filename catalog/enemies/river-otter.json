@@ -1,0 +1,11 @@
+{
+  "templateId": "river-otter",
+  "name": "Giant River Otter",
+  "description": "An otter guards a rocky stretch of a rushing river.",
+  "imageKey": "enemies/river-otter.webp",
+  "health": 350,
+  "damage": 350,
+  "tags": [
+    "river"
+  ]
+}

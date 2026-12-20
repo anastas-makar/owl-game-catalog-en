@@ -1,0 +1,11 @@
+{
+  "templateId": "marsh-crocodile",
+  "name": "Hostile Marsh Crocodile",
+  "description": "A crocodile lurking in the reeds snaps at anything that comes close.",
+  "imageKey": "enemies/marsh-crocodile.webp",
+  "health": 450,
+  "damage": 450,
+  "tags": [
+    "swamp"
+  ]
+}

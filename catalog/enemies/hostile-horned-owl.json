@@ -1,0 +1,13 @@
+{
+  "templateId": "hostile-horned-owl",
+  "name": "Hostile Horned Owl",
+  "description": "A horned owl silently watches over the trees of the marsh.",
+  "imageKey": "enemies/hostile-horned-owl.webp",
+  "health": 350,
+  "damage": 350,
+  "tags": [
+    "swamp",
+    "forest",
+    "bird"
+  ]
+}

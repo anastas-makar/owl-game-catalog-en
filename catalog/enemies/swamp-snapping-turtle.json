@@ -1,0 +1,11 @@
+{
+  "templateId": "swamp-snapping-turtle",
+  "name": "Swamp Snapping Turtle",
+  "description": "A heavy shell conceals a surprisingly quick and dangerous swamp turtle.",
+  "imageKey": "enemies/swamp-snapping-turtle.webp",
+  "health": 400,
+  "damage": 350,
+  "tags": [
+    "swamp"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "templateId": "giant-venomous-spider",
+  "name": "Venomous Marsh Spider",
+  "description": "A large spider spins sticky webs between marsh roots.",
+  "imageKey": "enemies/giant-venomous-spider.webp",
+  "health": 350,
+  "damage": 400,
+  "tags": [
+    "swamp",
+    "forest"
+  ]
+}

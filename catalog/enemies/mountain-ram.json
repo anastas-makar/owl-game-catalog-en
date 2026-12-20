@@ -1,0 +1,11 @@
+{
+  "templateId": "mountain-ram",
+  "name": "Stonehorn Mountain Ram",
+  "description": "Stone armor and heavy horns protect this ram on mountain trails.",
+  "imageKey": "enemies/mountain-ram.webp",
+  "health": 500,
+  "damage": 400,
+  "tags": [
+    "mountain"
+  ]
+}

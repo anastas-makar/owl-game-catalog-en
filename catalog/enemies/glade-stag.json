@@ -1,0 +1,12 @@
+{
+  "templateId": "glade-stag",
+  "name": "Enchanted Glade Stag",
+  "description": "A branching antlered stag bars strangers from the clearing.",
+  "imageKey": "enemies/glade-stag.webp",
+  "health": 450,
+  "damage": 400,
+  "tags": [
+    "glade",
+    "forest"
+  ]
+}

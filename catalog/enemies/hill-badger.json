@@ -1,0 +1,12 @@
+{
+  "templateId": "hill-badger",
+  "name": "Giant Hill Badger",
+  "description": "A giant badger defends its burrow on a grassy hill.",
+  "imageKey": "enemies/hill-badger.webp",
+  "health": 450,
+  "damage": 350,
+  "tags": [
+    "hill",
+    "plain"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "templateId": "plain-griffin",
+  "name": "Young Griffin of the Golden Plains",
+  "description": "A young griffin patrols the golden grasslands.",
+  "imageKey": "enemies/plain-griffin.webp",
+  "health": 450,
+  "damage": 450,
+  "tags": [
+    "plain",
+    "bird"
+  ]
+}

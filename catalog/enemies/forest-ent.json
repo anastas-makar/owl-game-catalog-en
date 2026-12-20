@@ -1,0 +1,11 @@
+{
+  "templateId": "forest-ent",
+  "name": "Ancient Mossy Ent",
+  "description": "An ancient tree with a stern face guards the forest depths.",
+  "imageKey": "enemies/forest-ent.webp",
+  "health": 550,
+  "damage": 400,
+  "tags": [
+    "forest"
+  ]
+}
