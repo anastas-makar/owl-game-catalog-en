@@ -1,0 +1,11 @@
+{
+  "templateId": "blood-red-scorpion",
+  "name": "Blood-red Marsh Scorpion",
+  "description": "A red scorpion hides on dry hummocks amid the mire.",
+  "imageKey": "enemies/blood-red-scorpion.webp",
+  "health": 350,
+  "damage": 450,
+  "tags": [
+    "swamp"
+  ]
+}

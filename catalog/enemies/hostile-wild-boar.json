@@ -1,0 +1,13 @@
+{
+  "templateId": "hostile-wild-boar",
+  "name": "Furious Marsh Boar",
+  "description": "A large boar roots in the damp soil and dislikes intruders.",
+  "imageKey": "enemies/hostile-wild-boar.webp",
+  "health": 450,
+  "damage": 400,
+  "tags": [
+    "swamp",
+    "forest",
+    "hill"
+  ]
+}

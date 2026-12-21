@@ -1,0 +1,11 @@
+{
+  "templateId": "lake-pike",
+  "name": "Giant Lake Pike",
+  "description": "A giant pike strikes at movement near the lake shore.",
+  "imageKey": "enemies/lake-pike.webp",
+  "health": 400,
+  "damage": 450,
+  "tags": [
+    "lake"
+  ]
+}

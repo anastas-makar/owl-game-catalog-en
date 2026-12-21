@@ -1,0 +1,12 @@
+{
+  "templateId": "waterfall-drake",
+  "name": "Blue Waterfall Drake",
+  "description": "A blue drake hides in the spray at the foot of a waterfall.",
+  "imageKey": "enemies/waterfall-drake.webp",
+  "health": 500,
+  "damage": 500,
+  "tags": [
+    "waterfall",
+    "river"
+  ]
+}

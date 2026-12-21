@@ -1,0 +1,12 @@
+{
+  "templateId": "field-mantis",
+  "name": "Amber Field Mantis",
+  "description": "A giant mantis waits for prey among the ripe grain.",
+  "imageKey": "enemies/field-mantis.webp",
+  "health": 350,
+  "damage": 400,
+  "tags": [
+    "field",
+    "plain"
+  ]
+}

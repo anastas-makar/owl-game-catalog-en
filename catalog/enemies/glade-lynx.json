@@ -1,0 +1,12 @@
+{
+  "templateId": "glade-lynx",
+  "name": "Fierce Glade Lynx",
+  "description": "A lynx waits for travelers at a sunlit forest edge.",
+  "imageKey": "enemies/glade-lynx.webp",
+  "health": 400,
+  "damage": 400,
+  "tags": [
+    "glade",
+    "forest"
+  ]
+}

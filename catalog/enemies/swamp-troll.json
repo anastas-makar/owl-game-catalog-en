@@ -1,0 +1,11 @@
+{
+  "templateId": "swamp-troll",
+  "name": "Mossy Swamp Troll",
+  "description": "A silent troll covered in moss and mud guards the mire.",
+  "imageKey": "enemies/swamp-troll.webp",
+  "health": 550,
+  "damage": 500,
+  "tags": [
+    "swamp"
+  ]
+}

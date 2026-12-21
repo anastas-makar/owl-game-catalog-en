@@ -1,0 +1,12 @@
+{
+  "templateId": "ghostly-marsh-frog",
+  "name": "Ghostly Marsh Frog",
+  "description": "A translucent frog appears above the marsh water.",
+  "imageKey": "enemies/ghostly-marsh-frog.webp",
+  "health": 250,
+  "damage": 250,
+  "tags": [
+    "swamp",
+    "weak"
+  ]
+}

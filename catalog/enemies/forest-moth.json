@@ -1,0 +1,12 @@
+{
+  "templateId": "forest-moth",
+  "name": "Giant Bright-eyed Forest Moth",
+  "description": "The forest moth has wings patterned like watchful eyes.",
+  "imageKey": "enemies/forest-moth.webp",
+  "health": 300,
+  "damage": 350,
+  "tags": [
+    "forest",
+    "flying"
+  ]
+}
