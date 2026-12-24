@@ -1,0 +1,9 @@
+{
+  "templateId": "light‑colored-bathtub",
+  "name": "Light-Colored Bathtub",
+  "imageKey": "furniture/light‑colored-bathtub.webp",
+  "price": 50,
+  "height": 0.3,
+  "width": 0.3,
+  "type": "OTHER"
+}

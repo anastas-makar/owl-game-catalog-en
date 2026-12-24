@@ -1,0 +1,9 @@
+{
+  "templateId": "stool",
+  "name": "Stool",
+  "imageKey": "furniture/stool.webp",
+  "price": 20,
+  "height": 0.157,
+  "width": 0.18,
+  "type": "OTHER"
+}

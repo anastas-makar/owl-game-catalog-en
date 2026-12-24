@@ -1,0 +1,9 @@
+{
+  "templateId": "bathtub",
+  "name": "Bathtub",
+  "imageKey": "furniture/bathtub.webp",
+  "price": 50,
+  "height": 0.3,
+  "width": 0.3,
+  "type": "OTHER"
+}

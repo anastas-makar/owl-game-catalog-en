@@ -1,0 +1,9 @@
+{
+  "templateId": "still-life-painting",
+  "name": "Still Life Painting",
+  "imageKey": "furniture/still-life-painting.webp",
+  "price": 60,
+  "height": 0.179,
+  "width": 0.18,
+  "type": "OTHER"
+}

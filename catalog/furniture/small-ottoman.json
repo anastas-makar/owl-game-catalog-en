@@ -1,0 +1,9 @@
+{
+  "templateId": "small-ottoman",
+  "name": "Small Ottoman",
+  "imageKey": "furniture/small-ottoman.webp",
+  "price": 20,
+  "height": 0.086,
+  "width": 0.18,
+  "type": "OTHER"
+}

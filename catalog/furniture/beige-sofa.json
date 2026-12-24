@@ -1,0 +1,9 @@
+{
+  "templateId": "beige-sofa",
+  "name": "Beige Sofa",
+  "imageKey": "furniture/beige-sofa.webp",
+  "price": 35,
+  "height": 0.3,
+  "width": 0.3,
+  "type": "OTHER"
+}

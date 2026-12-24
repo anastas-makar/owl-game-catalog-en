@@ -1,0 +1,9 @@
+{
+  "templateId": "flower",
+  "name": "Potted Flower",
+  "imageKey": "furniture/flower.webp",
+  "price": 5,
+  "height": 0.18,
+  "width": 0.12,
+  "type": "OTHER"
+}
