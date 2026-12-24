@@ -1,0 +1,9 @@
+{
+  "templateId": "sunflower",
+  "name": "Sunflower",
+  "imageKey": "furniture/sunflower.webp",
+  "price": 15,
+  "height": 0.2,
+  "width": 0.102,
+  "type": "OTHER"
+}

@@ -1,0 +1,9 @@
+{
+  "templateId": "wardrobe",
+  "name": "Wardrobe",
+  "imageKey": "furniture/wardrobe.webp",
+  "price": 90,
+  "height": 0.363,
+  "width": 0.32,
+  "type": "OTHER"
+}

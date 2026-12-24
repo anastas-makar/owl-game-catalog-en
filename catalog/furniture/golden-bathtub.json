@@ -1,0 +1,9 @@
+{
+  "templateId": "golden-bathtub",
+  "name": "Golden Bathtub",
+  "imageKey": "furniture/golden-bathtub.webp",
+  "price": 70,
+  "height": 0.165,
+  "width": 0.3,
+  "type": "OTHER"
+}

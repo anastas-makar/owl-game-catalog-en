@@ -1,0 +1,9 @@
+{
+  "templateId": "palm-tree",
+  "name": "Potted Palm",
+  "imageKey": "furniture/palm-tree.webp",
+  "price": 25,
+  "height": 0.22,
+  "width": 0.187,
+  "type": "OTHER"
+}
